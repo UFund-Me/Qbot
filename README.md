@@ -629,6 +629,11 @@ Qbot买卖强弱指标(收费)
 如果你还没有币安账号：[注册页面](https://accounts.binance.com/en-NG/register?ref=130173909)（通过链接注册，享受交易返现优惠政策）
 
 
+
+## Community MCP Data Servers
+
+- [Deribit Crypto Options Volatility MCP](https://www.mcpstamp.com/free-servers/deribit-crypto-options-vol-mcp/) - Free MCP server for BTC and ETH options chains, implied volatility, and derivatives market data.
+
 ## 开源共创、社区共建
 
 首先，感谢自今年5月份开源以来收到广大用户的关注！我们在基础版本中开放了很多传统量化策略、深度学习、强化学习等人工智能策略和多因子库，为此，我们发起《Qbot人工智能量化交易社区共建计划》。采取以下两种方式共建共赢：
